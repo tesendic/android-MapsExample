@@ -5,12 +5,12 @@ plugins {
 
 android {
     namespace 'pmf.mapsexample'
-    compileSdk 34
+    compileSdk 37
 
     defaultConfig {
         applicationId "pmf.mapsexample"
         minSdk 24
-        targetSdk 34
+        targetSdk 37
         versionCode 1
         versionName "1.0"
 
